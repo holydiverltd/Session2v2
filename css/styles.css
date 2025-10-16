@@ -1,0 +1,59 @@
+:root{
+  --bg: #fbfcfd;
+  --surface: #ffffff;
+  --muted: #6b7280; /* subtle gray */
+  --accent: #4f46e5; /* soft indigo */
+  --card-border: #e6e9ee;
+  --radius: 12px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.site-header .brand{
+  font-weight:700;
+  color:var(--accent);
+  font-size:1rem;
+}
+.site-header{background:transparent}
+.nav-link{color:var(--muted); margin-left:1rem; text-decoration:none}
+.nav-link:hover{color:#111}
+
+.hero{padding-top:6rem; padding-bottom:6rem}
+.hero .display-4{font-weight:600; letter-spacing:-0.02em; color:#0f172a}
+.lead{color:var(--muted)}
+
+.btn-primary{
+  background:linear-gradient(90deg,var(--accent), #7c3aed);
+  border:0;
+  box-shadow:none;
+}
+
+.project-card{
+  border-radius:var(--radius);
+  border:1px solid var(--card-border);
+  background:var(--surface);
+  transition:transform .18s ease, box-shadow .18s ease;
+}
+.project-card:hover{transform:translateY(-6px); box-shadow:0 8px 30px rgba(12,15,20,0.06)}
+.project-card .thumb{height:140px; border-radius:8px; background:linear-gradient(180deg,#eef2ff,#f8fafc)}
+
+.tech-list{color:var(--muted); font-size:.85rem}
+.link-underline{color:var(--accent); text-decoration:none}
+.link-underline:hover{text-decoration:underline}
+
+/* Responsive tweaks */
+@media (max-width:767px){
+  .hero{padding-top:3rem; padding-bottom:3rem}
+  .site-header .brand{font-size:0.95rem}
+}
+
+/* Accessibility: focus states */
+a:focus{outline:3px solid rgba(79,70,229,0.15); outline-offset:3px}
